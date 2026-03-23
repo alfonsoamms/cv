@@ -1,278 +1,161 @@
-import {
-  AmbitLogo,
-  BarepapersLogo,
-  BimLogo,
-  CDGOLogo,
-  ClevertechLogo,
-  ConsultlyLogo,
-  EvercastLogo,
-  Howdy,
-  JarockiMeLogo,
-  JojoMobileLogo,
-  Minimal,
-  MobileVikingsLogo,
-  MonitoLogo,
-  NSNLogo,
-  ParabolLogo,
-  TastyCloudLogo,
-  YearProgressLogo,
-} from "@/images/logos";
-import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
+import { LinkedInIcon } from "@/components/icons";
 
 export const RESUME_DATA = {
-  name: "Bartosz Jarocki",
-  initials: "BJ",
-  location: "Wrocław, Poland, CET",
-  locationLink: "https://www.google.com/maps/place/Wrocław",
-  about:
-    "Full Stack Engineer focused on building products with extra attention to detail",
+  name: "Alfonso Martinez",
+  initials: "AM",
+  location: "Greater Boston, MA, US",
+  locationLink: "https://www.google.com/maps/place/Boston,+MA",
+  about: "Director of Product Management, Connected Networks at WellSky",
   summary:
-    "As a Full Stack Engineer, I have successfully taken multiple products from 0 to 1. I lead teams effectively, ensuring an environment where people can do their best work. Currently, I work mostly with TypeScript, React, Node.js, and GraphQL. I have over 8 years of experience in working remotely with companies all around the world.",
-  avatarUrl: "https://avatars.githubusercontent.com/u/1017620?v=4",
-  personalWebsiteUrl: "https://jarocki.me",
+    "Product leader with nearly 12 years of experience across healthcare, consulting, and growth-stage technology organizations. I have led product strategy and execution from manager to director level, including launching and scaling connected network and healthcare platform initiatives.",
+  avatarUrl: "",
+  personalWebsiteUrl: "https://www.linkedin.com/in/alfonsommartinez/",
   contact: {
-    email: "bartosz.jarocki@hey.com",
-    tel: "+48530213401",
+    email: "",
+    tel: "",
     social: [
       {
-        name: "GitHub",
-        url: "https://github.com/BartoszJarocki",
-        icon: GitHubIcon,
-      },
-      {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/bjarocki/",
+        url: "https://www.linkedin.com/in/alfonsommartinez/",
         icon: LinkedInIcon,
-      },
-      {
-        name: "X",
-        url: "https://x.com/BartoszJarocki",
-        icon: XIcon,
       },
     ],
   },
   education: [
     {
-      school: "Wrocław University of Technology",
-      degree: "Bachelor's Degree in Control systems engineering and Robotics",
-      start: "2007",
-      end: "2010",
+      school: "Massachusetts Institute of Technology - Sloan School of Management",
+      degree: "Master of Business Administration (MBA)",
+      start: "2018",
+      end: "2020",
+    },
+    {
+      school: "Bentley University",
+      degree: "BS; BA, Economics & Finance",
+      start: "",
+      end: "",
     },
   ],
   work: [
     {
-      company: "Parabol",
-      link: "https://parabol.co",
-      badges: ["Remote"],
-      title: "Senior Full Stack Developer",
-      logo: ParabolLogo,
-      start: "2021",
+      company: "WellSky",
+      link: "https://www.wellsky.com",
+      badges: [],
+      title: "Director Of Product Management",
+      start: "2025",
+      end: "Present",
+      description:
+        "Leading product management for Connected Networks initiatives and driving strategy, roadmap, and cross-functional execution.",
+    },
+    {
+      company: "Capital Rx",
+      link: "https://www.cap-rx.com",
+      badges: [],
+      title: "Director Of Product Management",
+      start: "2022",
       end: "2024",
       description:
-        "Implemented new features, led squad, worked on improving the way developers ship the code, started migration from Emotion to Tailwind CSS and more. Technologies: React, TypeScript, GraphQL",
+        "Led product direction and delivery for healthcare-focused software products, partnering across engineering, operations, and commercial teams.",
     },
     {
-      company: "Clevertech",
-      link: "https://clevertech.biz",
-      badges: ["Remote"],
-      title: "Lead Android Developer → Full Stack Developer",
-      logo: ClevertechLogo,
-      start: "2015",
+      company: "Capital Rx",
+      link: "https://www.cap-rx.com",
+      badges: [],
+      title: "Product Manager",
+      start: "2021",
+      end: "2022",
+      description:
+        "Managed product initiatives in a high-growth environment, translating customer and business needs into shipped platform capabilities.",
+    },
+    {
+      company: "Aetna (CVS Health)",
+      link: "https://www.aetna.com",
+      badges: [],
+      title: "Product Development Manager",
+      start: "2020",
       end: "2021",
       description:
-        "Created Android mobile apps and led teams for companies like Vision Media, DKMS, or AAA. Built live streaming application for Evercast from scratch. Technologies: Android, Kotlin, React, TypeScript, GraphQL",
+        "Owned product development efforts focused on healthcare solutions and cross-functional delivery.",
     },
     {
-      company: "Jojo Mobile",
-      link: "https://bsgroup.eu/",
+      company: "auggi",
+      link: "https://www.linkedin.com/company/auggi/",
+      badges: ["Co-Founder"],
+      title: "Co-Founder",
+      start: "2019",
+      end: "2020",
+      description:
+        "Co-founded a healthcare-oriented startup and helped shape early product vision and execution.",
+    },
+    {
+      company: "athenahealth",
+      link: "https://www.athenahealth.com",
       badges: [],
-      title: "Android Developer → Lead Android Developer",
-      logo: JojoMobileLogo,
-      start: "2012",
+      title: "Sr. Business Development Associate",
+      start: "2016",
+      end: "2018",
+      description:
+        "Supported growth and strategic partnerships in healthcare technology.",
+    },
+    {
+      company: "Accenture Strategy",
+      link: "https://www.accenture.com/us-en/services/strategy-index",
+      badges: [],
+      title: "Strategy Consultant",
+      start: "2015",
+      end: "2016",
+      description:
+        "Delivered strategy engagements and advisory work across enterprise clients.",
+    },
+    {
+      company: "Accenture",
+      link: "https://www.accenture.com",
+      badges: [],
+      title: "Senior Analyst",
+      start: "2013",
       end: "2015",
       description:
-        "Built an Android team, created Android apps for biggest Polish companies like LOT, Polskie Radio, Agora, PolskaPress",
-    },
-    {
-      company: "Nokia Siemens Networks",
-      link: "https://www.nokia.com",
-      badges: [],
-      title: "C/C++ Developer",
-      logo: NSNLogo,
-      start: "2010",
-      end: "2012",
-      description: "Creating and testing software for LTE base stations",
+        "Provided analysis and research support for consulting programs and strategic initiatives.",
     },
   ],
   skills: [
-    "JavaScript",
-    "TypeScript",
-    "React/Next.js/Remix",
-    "Node.js",
-    "GraphQL",
-    "Relay",
-    "WebRTC",
+    "Product Management",
+    "Product Strategy",
+    "Leadership",
+    "Business Development",
+    "Product Development",
+    "Healthcare Technology",
+    "Management",
   ],
   projects: [
     {
-      title: "Consultly",
-      techStack: [
-        "Side Project",
-        "TypeScript",
-        "Next.js",
-        "Vite",
-        "GraphQL",
-        "WebRTC",
-      ],
-      description: "A platform to build and grow your online business",
-      logo: ConsultlyLogo,
+      title: "Connected Networks at WellSky",
+      techStack: ["Product Leadership", "Healthcare", "Strategy"],
+      description:
+        "Leading connected network product initiatives to improve interoperability and outcomes.",
       link: {
-        label: "consultly.com",
-        href: "https://consultly.com/",
+        label: "wellsky.com",
+        href: "https://www.wellsky.com",
       },
     },
     {
-      title: "Monito",
-      techStack: ["Side Project", "TypeScript", "Next.js", "Browser Extension"],
+      title: "Platform Initiatives at Capital Rx",
+      techStack: ["Director of Product", "Healthcare", "Platform"],
       description:
-        "Browser extension that records everything happening in a web application",
-      logo: MonitoLogo,
+        "Directed roadmap and execution for scalable healthcare platform capabilities.",
       link: {
-        label: "monito.dev",
-        href: "https://monito.dev/",
+        label: "cap-rx.com",
+        href: "https://www.cap-rx.com",
       },
     },
     {
-      title: "Jarocki.me",
-      techStack: ["Side Project", "Next.js", "MDX"],
+      title: "Startup Product Build at auggi",
+      techStack: ["Co-Founder", "Product", "Early Stage"],
       description:
-        "My personal website and blog. Built with Next.js and Notion API",
-      logo: JarockiMeLogo,
+        "Co-founded and shaped an early-stage healthcare product from concept through initial execution.",
       link: {
-        label: "github.com",
-        href: "https://jarocki.me/",
+        label: "linkedin.com/company/auggi",
+        href: "https://www.linkedin.com/company/auggi/",
       },
-    },
-    {
-      title: "Minimal",
-      techStack: ["Side Project", "Next.js", "Puppeteer"],
-      description:
-        "Minimalist calendars, habit trackers and planners generator",
-      logo: Minimal,
-      link: {
-        label: "useminimal.com",
-        href: "https://useminimal.com/",
-      },
-    },
-    {
-      title: "Barepapers",
-      techStack: ["Side Project", "Next.js", "Puppeteer"],
-      description:
-        "Generates beautiful wallpapers using random shapes and gradients",
-      logo: BarepapersLogo,
-      link: {
-        label: "barepapers.com",
-        href: "https://barepapers.com/",
-      },
-    },
-    {
-      title: "Year progress",
-      techStack: ["Side Project", "TypeScript", "Next.js"],
-      description: "Tracks current year progress and displays a countdown",
-      logo: YearProgressLogo,
-      link: {
-        label: "getyearprogress.com",
-        href: "https://getyearprogress.com/",
-      },
-    },
-    {
-      title: "Parabol",
-      techStack: [
-        "Full Stack Developer",
-        "TypeScript",
-        "React",
-        "Node.js",
-        "GraphQL",
-      ],
-      description:
-        "The Agile meeting co-pilot that delivers better meetings with less effort",
-      logo: ParabolLogo,
-      link: {
-        label: "github.com",
-        href: "https://parabol.co/",
-      },
-    },
-    {
-      title: "Evercast",
-      techStack: [
-        "Lead Frontend Developer",
-
-        "TypeScript",
-        "React",
-        "Node.js",
-        "GraphQL",
-      ],
-      description:
-        "Creative collaboration platform that combines video conferencing and HD media streaming",
-      logo: EvercastLogo,
-      link: {
-        label: "evercast.us",
-        href: "https://www.evercast.us/",
-      },
-    },
-    {
-      title: "Mobile Vikings",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Android application for leading virtual mobile operator in Poland",
-      logo: MobileVikingsLogo,
-      link: {
-        label: "mobilevikings.pl",
-        href: "https://mobilevikings.pl/",
-      },
-    },
-    {
-      title: "Howdy",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Howdy is a place for you to join communities you care about",
-      logo: Howdy,
-      link: {
-        label: "play.google.com",
-        href: "https://howdy.co/",
-      },
-    },
-    {
-      title: "Tastycloud",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Android application for managing and displaying restaurant menus in kiosk mode",
-      logo: TastyCloudLogo,
-      link: {
-        label: "tastycloud.fr",
-        href: "https://www.tastycloud.fr/",
-      },
-    },
-    {
-      title: "Ambit",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Android application that helps with sharing your contact details",
-      logo: AmbitLogo,
-    },
-    {
-      title: "Bim",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Android application that helps with booking a table in a restaurants",
-      logo: BimLogo,
-    },
-    {
-      title: "Canal Digital GO",
-      techStack: ["Lead Android Developer", "Android", "Kotlin"],
-      description:
-        "Video streaming mobile application for Canal Digital subscribers",
-      logo: CDGOLogo,
     },
   ],
 } as const;
